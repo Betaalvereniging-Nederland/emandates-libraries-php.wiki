@@ -1,7 +1,5 @@
 Welcome to the emandates-libraries-php wiki!
 
-Welcome to the emandates-libraries-dotnet wiki!
-
 1. [Introduction](https://github.com/Currence-Online/emandates-libraries-php/wiki/1.-Introduction)
 1. [eMandates Solution Overview](https://github.com/Currence-Online/emandates-libraries-php/wiki/2.-eMandates-Solution-Overview)
 1. [Generic Integration Guidelines](https://github.com/Currence-Online/emandates-libraries-php/wiki/3.-Generic-Integration-Guidelines)
